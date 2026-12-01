@@ -87,6 +87,9 @@ smallvec = { version = "1.15.1", features = [
     "arbitrary",
 ] }
 good_lp = { version = "1.14.2", features = ["coin_cbc"], default-features = false }
+libs = {
+    path = "../Nekozuki-library"
+}
 
 [[bin]]
 name = "2025_1_1"
@@ -179,3 +182,11 @@ path = "2025/src/12_1.rs"
 [[bin]]
 name = "2025_12_2"
 path = "2025/src/12_2.rs"
+
+[[bin]]
+name = "2026_1_1"
+path = "2026/day1/src/0.rs"
+
+[[bin]]
+name = "2026_1_2"
+path = "2026/day1/src/1.rs"
