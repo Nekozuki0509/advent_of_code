@@ -230,3 +230,11 @@ path = "2026/day6/src/0.rs"
 [[bin]]
 name = "2026_6_2"
 path = "2026/day6/src/1.rs"
+
+[[bin]]
+name = "2026_7_1"
+path = "2026/day7/src/0.rs"
+
+[[bin]]
+name = "2026_7_2"
+path = "2026/day7/src/1.rs"
